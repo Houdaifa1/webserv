@@ -8,7 +8,7 @@
 ![42](https://img.shields.io/badge/school-42-black?style=for-the-badge)
 ![Score](https://img.shields.io/badge/score-125%2F100-brightgreen?style=for-the-badge)
 
-**[Send it requests in your browser](https://houdaifa.dev/work/webserv/)**, made by [Houdaifa Drahm](https://houdaifa.dev/)
+**[Send it requests in your browser](https://houdaifa.dev/work/webserv/)**, demo by [Houdaifa Drahm](https://houdaifa.dev/)
 
 </div>
 
